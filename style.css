@@ -25,6 +25,10 @@ h2 {
   text-align: center;
 }
 
+ul {
+  list-style-type: none;
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, 375px);
@@ -50,6 +54,17 @@ h2 {
 .card:hover {
   transform: scale(1.02);
   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+ul.horizontal-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+ul.horizontal-list li {
+  margin-right: 10px;
 }
 
 .card--text {
