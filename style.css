@@ -16,13 +16,22 @@ body {
   font-family: sans-serif;
 }
 
-img {
-  max-width: 100%;
-}
-
 h1,
 h2 {
   text-align: center;
+}
+
+h3 {
+  text-align: center;
+  font-size: medium;
+}
+
+p {
+  font-size: small;
+}
+
+ul {
+  list-style: none;
 }
 
 .cards {
@@ -37,14 +46,17 @@ h2 {
 }
 
 .card {
-  width: 100%;
-  justify-self: center;
-
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   border: 1px solid #252525;
   border-radius: 8px;
+  width: 100%;
+  justify-self: center;
+}
 
-  cursor: pointer;
-  transition: all 300ms;
+.card--img {
+  /* nada*/
 }
 
 .card:hover {
@@ -55,13 +67,54 @@ h2 {
 .card--text {
   margin: 0.2rem;
   padding: 1rem;
-
   border-radius: 5px;
+  width: 100%;
+  text-align: left; /* Left-align the list items */
 }
 
-.card--img {
+
+
+
+.card--button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background: none;
+  padding: 0;
+  width: 100%;
+  height: auto;
+}
+
+.card--button img {
   display: block;
   margin: 0 auto;
-
+  align-self: center;
   box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
+  max-width: 100%;
+}
+
+button {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+button img {
+  display: block;
+  margin: 0 auto;
+  align-self: center;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
+  max-width: 100%; /* Ensures responsiveness */
+}
+
+.version {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 25px);
+  gap: 15px;
+  justify-content: center;
+  justify-items: center;
+
+  padding: 2rem 0;
+  margin-bottom: 2rem;
 }
