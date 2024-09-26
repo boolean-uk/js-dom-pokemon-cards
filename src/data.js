@@ -1,4 +1,5 @@
-const data = [
+
+ const data = [
   {
     name: "bulbasaur",
     sprites: {
@@ -8500,5 +8501,3 @@ const data = [
     id: 20
   }
 ];
-
-window.data = data;
