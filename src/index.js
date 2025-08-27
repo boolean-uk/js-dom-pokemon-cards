@@ -10,9 +10,6 @@ data.forEach(poke_ob => {
     const ul = document.createElement('ul');
     const p = document.createElement('p');
 
-    // li
-    li.className = 'card';
-
     // h2
     h2.textContent = capitalize(poke_ob.name);
     h2.className = 'card--title';
@@ -44,27 +41,19 @@ data.forEach(poke_ob => {
     li.appendChild(ul);
 
     //p
-    p.className = 'card--text'
-    p.textContent = "Appeared in Pokemon "
     let games = [];
     poke_ob.game_indices.forEach(poke_game => {
         games.push(capitalize(poke_game.version.name));
     })
-    p.textContent += arrayToStringWithAnd(games) + "."
 
+    p.className = 'card--text'
+    p.textContent = "Appeared in Pokemon " + arrayToStringWithAnd(games) + "."
     li.appendChild(p)
 
+    // li
+    li.className = 'card';
     rootCardList.appendChild(li)
 });
-
-var nextImg = ((sprites) => {
-    var currImg = sprites.values();
-
-    return () => {
-        console.log(currImg);
-    }
-
-})
 
 function capitalize(s) {
     return String(s).charAt(0).toUpperCase() + String(s).slice(1);
