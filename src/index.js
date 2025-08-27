@@ -24,11 +24,21 @@ data.forEach(pokemon => {
         statsList.appendChild(stats);
     });
 
+    const gameList = document.createElement('ul');
+    gameList.className = 'card--text';
+    pokemon.game_indices.forEach(game => {
+        const games = document.createElement('li');
+        games.textContent = `${game.version.name}`;
+        gameList.appendChild(games);
+    });
+
     card.appendChild(name);
     card.appendChild(img);
     card.appendChild(statsList);
+    card.appendChild(gameList);
 
     pokemonCard.appendChild(card);
+        
 });
 
 
