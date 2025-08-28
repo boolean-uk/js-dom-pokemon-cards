@@ -274,7 +274,7 @@ const data = [
         }
       }
     ],
-    game_indices: [
+    game_indices: [ 
       {
         game_index: 153,
         version: {
