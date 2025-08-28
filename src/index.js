@@ -22,9 +22,19 @@ function createOnePokemon(onePokemonObject) {
         cardStatList.appendChild(statListItem)
     }
 
+    const cardGameList = document.createElement('ul')
+
+    for (const games of onePokemonObject.game_indices) {
+        const gameListItem = document.createElement('li')
+        gameListItem.classList.add('card--text')
+        gameListItem.textContent = games.version.name.toUpperCase() + ": " + games.game_index
+        cardGameList.appendChild(gameListItem)
+    }
+
     newCard.appendChild(cardTitle)
-    newCard.appendChild(cardImage)
+    newCard.appendChild(cardImage) 
     newCard.appendChild(cardStatList)
+    newCard.appendChild(cardGameList)
 
     allCards.appendChild(newCard)
 }
