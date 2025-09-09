@@ -24,6 +24,9 @@ h1,
 h2 {
   text-align: center;
 }
+h3 {
+    text-align: center;
+}
 
 .cards {
   display: grid;
@@ -65,3 +68,25 @@ h2 {
 
   box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
 }
+
+.card--game-list {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.prev {
+    background-color: red;
+}
+
+.next {
+    background-color: green;
+}
+
+.prev:hover {
+    background-color: mediumvioletred;
+}
+
+.next:hover {
+    background-color: lightgreen;
+}
+
