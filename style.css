@@ -73,3 +73,20 @@ h3 {
     display: flex;
     flex-flow: row wrap;
 }
+
+.prev {
+    background-color: red;
+}
+
+.next {
+    background-color: green;
+}
+
+.prev:hover {
+    background-color: mediumvioletred;
+}
+
+.next:hover {
+    background-color: lightgreen;
+}
+
